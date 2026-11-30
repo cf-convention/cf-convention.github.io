@@ -14,22 +14,14 @@ group: "navigation"
 
 The [CF Conventions YouTube channel][YouTube] hosts training videos and recordings of presentations from some CF workshops.
 
-Below is a selection of introductory videos.
+Below is a selection of introductory videos.<br><br>
 
-<div class="row">
-<div class="col-md-6">
 <p><strong>Introduction to the CF Metadata Conventions</strong> (Jonathan Gregory)</p>
-<div class="embed-responsive embed-responsive-16by9">
-<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/VgO1hnhIS1E" title="Introduction to the CF Metadata Conventions - Jonathan Gregory" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-</div>
-<div class="col-md-6">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VgO1hnhIS1E" title="Introduction to the CF Metadata Conventions - Jonathan Gregory" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+
 <p><strong>CF Standard Names and other CF Vocabularies</strong> (Alison Pamment)</p>
-<div class="embed-responsive embed-responsive-16by9">
-<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/6OZBIZa_0no" title="CF Standard Names and other CF Vocabularies - Alison Pamment" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-</div>
-</div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6OZBIZa_0no?si=wLjfGRw8vvyVAhI6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 
 
 ### Additional Training Resources

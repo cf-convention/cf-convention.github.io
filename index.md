@@ -23,15 +23,14 @@ markdown="1" signals that the text within the div is markdown, not HTML. -->
 
 <!-- Block 1: About + video -->
 <div class="row row-block row-centered">
-<div class="col-md-8" markdown="1">
+<div class="col-md-8 home-intro" markdown="1">
 
-The CF metadata conventions are designed to promote the processing and sharing of files created with the [NetCDF API](https://www.unidata.ucar.edu/software/netcdf).
+The CF metadata conventions are designed to promote the processing and sharing of geospatial data.
 The conventions define metadata that provide a definitive description of what the data in each variable represents, and the spatial and temporal properties of the data.
 This enables users of data from different sources to decide which quantities are comparable, and facilitates building applications with powerful extraction, regridding, and display capabilities.
 The CF convention includes a standard name table, which defines strings that identify physical quantities.
 
 Initially CF was developed for gridded data from climate and forecast models (hence "CF") of the atmosphere and ocean, but its use has subsequently extended to other geosciences, and to observations as well as numerical models.
-The use of CF is recommended where applicable by Unidata.
 
 </div>
 <div class="col-md-4">
@@ -53,20 +52,20 @@ The use of CF is recommended where applicable by Unidata.
 
 <!-- Block 2: Conventions -->
 <div class="row row-block row-centered">
-<div class="col-md-6" markdown="1">
+<div class="col-md-5" markdown="1">
 
 ### Conventions
 
-<span style="display: inline-block; min-width: 11em; font-weight: bold;">Latest release (1.13)</span>
-[HTML](Data/cf-conventions/cf-conventions-1.13/cf-conventions.html){:.btn .btn-primary .btn-lg style="margin-bottom: 8px"}
-[PDF](Data/cf-conventions/cf-conventions-1.13/cf-conventions.pdf){:.btn .btn-primary .btn-lg style="margin-bottom: 8px"}
+<span class="button-label">Latest release (1.13)</span>
+[HTML](Data/cf-conventions/cf-conventions-1.13/cf-conventions.html){:.btn .btn-primary .btn-lg .btn-spaced}
+[PDF](Data/cf-conventions/cf-conventions-1.13/cf-conventions.pdf){:.btn .btn-primary .btn-lg .btn-spaced}
 
-<span style="display: inline-block; min-width: 11em; font-weight: bold;">Working draft</span>
-[HTML](/cf-conventions/cf-conventions.html){:.btn .btn-default .btn-lg style="margin-bottom: 8px"}
-[PDF](/cf-conventions/cf-conventions.pdf){:.btn .btn-default .btn-lg style="margin-bottom: 8px"}
+<span class="button-label">Working draft</span>
+[HTML](/cf-conventions/cf-conventions.html){:.btn .btn-default .btn-lg .btn-spaced}
+[PDF](/cf-conventions/cf-conventions.pdf){:.btn .btn-default .btn-lg .btn-spaced}
 
 </div>
-<div class="col-md-6" markdown="1">
+<div class="col-md-7 home-intro" markdown="1">
 
 The CF conventions document describes the metadata that CF-compliant files should contain.
 The latest release is the current agreed version of the conventions.
@@ -77,7 +76,7 @@ The working draft includes changes that have been accepted but not yet released.
 
 <!-- Block 3: Vocabularies -->
 <div class="row row-block row-centered">
-<div class="col-md-6" markdown="1">
+<div class="col-md-6 home-intro" markdown="1">
 
 ### Vocabularies
 
@@ -96,9 +95,11 @@ The standard name table identifies physical quantities, the area type table desc
 
 <!-- Block 4: Get involved + image -->
 <div class="row row-block row-centered">
-<div class="col-md-4" markdown="1">
+<div class="col-md-4 home-intro" markdown="1">
 
 ### Get involved
+
+**CF relies on community support.**
 
 CF is developed through open discussion on GitHub.
 If you would like to propose a change, make a suggestion, report a problem or ask a question, please [see here](discussion.html).
@@ -118,7 +119,7 @@ The CF community embraces a philosophy of producing excellence by maintaining an
 </div>
 
 <!-- Blocks 5 and 6: Questions and comments | Other resources -->
-<div class="row">
+<div class="row row-secondary">
 <div class="col-md-6" markdown="1">
 
 ### Questions or comments&#x2753;

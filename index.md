@@ -149,7 +149,7 @@ Proposals for changing CF: [vocabulary](https://github.com/cf-convention/vocabul
 
 Overview of CF, presented at 2025 AGU: [DOI](https://doi.org/10.5281/zenodo.15015065) [PDF](https://zenodo.org/records/15015065/files/2024-12_AGU_CF_OpenSciPrize_presentation.pdf?download=1&preview=1)
 
-More detailed [presentation](Data/cf-documents/overview/viewgraphs.pdf) and [paper](Data/cf-documents/overview/article.pdf) about CF basics
+More detailed [paper](Data/cf-documents/overview/article.pdf) about CF basics
 
 </div>
 </div>

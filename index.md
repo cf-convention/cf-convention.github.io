@@ -9,6 +9,8 @@ hero_header: CF Metadata Conventions # Only displays if hero_image or hero_gradi
 #hero_paragraph: Some words about the CF Conventions # Only displays if hero_image or hero_gradient are provided
 hero_button_text: View latest release # Only displays if hero_image or hero_gradient are provided
 hero_button_url: Data/cf-conventions/cf-conventions-1.13/cf-conventions.html # Only displays if hero_image or hero_gradient are provided
+hero_button2_text: View standard names # Optional second button; only displays if hero_image or hero_gradient are provided
+hero_button2_url: Data/cf-standard-names/current/build/cf-standard-name-table.html # Optional second button; only displays if hero_image or hero_gradient are provided
 ---
 
 <br>

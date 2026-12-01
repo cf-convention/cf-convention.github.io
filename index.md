@@ -25,12 +25,12 @@ markdown="1" signals that the text within the div is markdown, not HTML. -->
 <div class="row row-block row-centered">
 <div class="col-md-8 home-intro" markdown="1">
 
-The CF metadata conventions are designed to promote the processing and sharing of geospatial data.
+The CF metadata conventions are designed to promote the processing and sharing of geoscientific data.
 The conventions define metadata that provide a definitive description of what the data in each variable represents, and the spatial and temporal properties of the data.
 This enables users of data from different sources to decide which quantities are comparable, and facilitates building applications with powerful extraction, regridding, and display capabilities.
 The CF convention includes a standard name table, which defines strings that identify physical quantities.
 
-Initially CF was developed for gridded data from climate and forecast models (hence "CF") of the atmosphere and ocean, but its use has subsequently extended to other geosciences, and to observations as well as numerical models.
+Initially CF was developed for gridded datasets created with the netCDF API from climate and forecast models (hence "CF") of the atmosphere and ocean, but its use has subsequently extended to other geosciences, to observations as well as numerical models, and to other structures and formats of dataset than netCDF.
 
 </div>
 <div class="col-md-4">
@@ -67,7 +67,7 @@ Initially CF was developed for gridded data from climate and forecast models (he
 </div>
 <div class="col-md-7 home-intro" markdown="1">
 
-The CF conventions document describes the metadata that CF-compliant files should contain.
+The CF conventions document describes the metadata that CF-compliant datasets may, should or must contain.
 The latest release is the current agreed version of the conventions.
 The working draft includes changes that have been accepted but not yet released.
 
@@ -80,8 +80,7 @@ The working draft includes changes that have been accepted but not yet released.
 
 ### Vocabularies
 
-Alongside the conventions, CF maintains controlled vocabularies that give data a shared meaning.
-The standard name table identifies physical quantities, the area type table describes the types of surface that data may represent, and the standardized region list names geographical regions.
+Alongside the conventions, CF maintains controlled vocabularies, which specify and define the possible text strings that are allowed for particular aspects of the metadata. Standard names identify physical quantities, area types identify horizontal areas by what they contain (e.g. surface cover), and standardized regions identify geographical areas.
 
 </div>
 <div class="col-md-6" markdown="1">
@@ -94,12 +93,16 @@ The standard name table identifies physical quantities, the area type table desc
 </div>
 
 <!-- Block 4: Get involved + image -->
+<div class="row row-block" style="margin-bottom: 0">
+<div class="col-md-12" markdown="1">
+
+### Be Part of CF – Built by the Community
+
+</div>
+</div>
+
 <div class="row row-block row-centered">
 <div class="col-md-4 home-intro" markdown="1">
-
-### Get involved
-
-**CF relies on community support.**
 
 CF is developed through open discussion on GitHub.
 If you would like to propose a change, make a suggestion, report a problem or ask a question, please [see here](discussion.html).
@@ -111,8 +114,8 @@ The CF community embraces a philosophy of producing excellence by maintaining an
 <div class="col-md-8">
 
 <figure>
-<img src="Data/media/images/CF2024_group2_cropped.jpg" style="max-width:100%; height:auto;" alt="Members of the CF community at the 2024 conventions workshop">
-<figcaption>Members of the CF community at the 2024 conventions workshop</figcaption>
+<img src="Data/media/images/CF2026_group_cropped.png" style="max-width:100%; height:auto;" alt="Members of the CF community at the 2024 conventions workshop">
+<figcaption>Members of the CF community at the 2026 conventions workshop</figcaption>
 </figure>
 
 </div>

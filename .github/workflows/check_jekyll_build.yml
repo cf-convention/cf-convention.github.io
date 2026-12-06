@@ -1,16 +1,15 @@
 #
-# GitHub Actions Workflow for pull request events to make sure 
-# Markdown links are not-broken and Jekyll still builds. 
-# If successful, the resulting html files are uploaded as 
-# artifacts to make it easier to preview the results of a PR.
+# GitHub Actions workflow to check Markdown links and verify
+# that the CF website builds successfully with Jekyll.
 #
 # For more information on the actions used in this workflow, please see:
 #   https://github.com/actions/checkout
 #   https://github.com/lycheeverse/lychee-action
-#   https://github.com/marketplace/actions/build-jekyll
-#   https://github.com/actions/upload-artifact
+#   https://github.com/actions/jekyll-build-pages
 #
+
 name: Check markdown links and Jekyll build
+
 on:
   pull_request:
     types: [opened, synchronize, reopened, edited]
@@ -21,7 +20,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+
+      - name: Fetch conventions contributors
+        run: |
+          curl --fail --silent --show-error --location \
+            --connect-timeout 10 \
+            --max-time 60 \
+            --retry 3 \
+            https://raw.githubusercontent.com/cf-convention/cf-conventions/main/conventions_contributors.md \
+            --output conventions_contributors.md
+
+          test -s conventions_contributors.md
 
       - name: Check markdown links
         uses: lycheeverse/lychee-action@v2.9.0
@@ -37,4 +47,3 @@ jobs:
 
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
-          

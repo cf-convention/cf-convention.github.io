@@ -50,7 +50,7 @@ Because it is community-supported and community-driven, turnaround on questions 
 
 ### How does CF relate to other conventions/specifications (especially COARDS and netCDF)?
 
-CF is a convention built on top of the netCDF standard, and it generalizes and extends the netCDF [COARDS conventions](https://ferret.pmel.noaa.gov/noaa_coop/coop_cdf_profile.html).
+CF is a convention built on top of the netCDF standard, and it generalizes and extends the netCDF [COARDS conventions](COARDS/).
 Whereas the netCDF specification is designed to be domain-agnostic, the CF conventions were developed specifically to target climatology and weather forecasting domains.
 Since then, the CF conventions have targeted earth science domains more broadly, and expanded from a focus on models to include observational data.
 
@@ -70,7 +70,7 @@ Not entirely; because CF is a netCDF convention, it assumes the netCDF standard 
 And it relies on the UDUNITS system of specifying units (see [Units in CF (UDUNITS)](#units-in-cf-udunits) below).
 CF does not replicate the information from these other documents, so to adhere to CF you may need to become familiar with the other specifications as well, particularly the netCDF User's Guide.
 
-The CF Conventions were originally based on the netCDF convention called the [COARDS conventions](https://ferret.pmel.noaa.gov/noaa_coop/coop_cdf_profile.html) (named for their sponsor, the Cooperative Ocean/Atmosphere Research Data Service), developed in 1995.
+The CF Conventions were originally based on the netCDF convention called the [COARDS conventions](COARDS/) (named for their sponsor, the Cooperative Ocean/Atmosphere Research Data Service), developed in 1995.
 While there may be a few things in that document that are not documented in CF, working with the CF conventions does not require previous understanding of COARDS.
 
 Aside from those references, a CF principle is to be self-contained.

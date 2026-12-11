@@ -15,7 +15,7 @@ group: "navigation"
 ### HTML versions (most current first)
 N.B. For technical reasons, no standard name table was published with version number 38
 
-[v95](Data/cf-standard-names/94/build/cf-standard-name-table.html) &nbsp;
+[v95](Data/cf-standard-names/95/build/cf-standard-name-table.html) &nbsp;
 [v94](Data/cf-standard-names/94/build/cf-standard-name-table.html) &nbsp;
 [v93](Data/cf-standard-names/93/build/cf-standard-name-table.html) &nbsp;
 [v92](Data/cf-standard-names/92/build/cf-standard-name-table.html) &nbsp;
@@ -113,7 +113,7 @@ N.B. For technical reasons, no standard name table was published with version nu
 ### XML versions (most current first)
 N.B. For technical reasons, no standard name table was published with version number 38
 
-[v95](Data/cf-standard-names/94/src/cf-standard-name-table.xml) &nbsp;
+[v95](Data/cf-standard-names/95/src/cf-standard-name-table.xml) &nbsp;
 [v94](Data/cf-standard-names/94/src/cf-standard-name-table.xml) &nbsp;
 [v93](Data/cf-standard-names/93/src/cf-standard-name-table.xml) &nbsp;
 [v92](Data/cf-standard-names/92/src/cf-standard-name-table.xml) &nbsp;

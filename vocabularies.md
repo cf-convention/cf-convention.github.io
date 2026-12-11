@@ -239,6 +239,9 @@ N.B. For technical reasons, no standard name table was published with version nu
 [v65](Data/cf-standard-names/65/build/kwic_index_for_cf_standard_names.html) &nbsp;
 [v47](Data/cf-standard-names/47/build/kwic_index_for_cf_standard_names.html) &nbsp;
 
+<div class="row row-centered">
+<div class="col-md-6" markdown="1">
+
 ### Documents
 - [Guidelines](Data/cf-standard-names/docs/guidelines.html) for Construction of CF Standard Names
 - List of [contributors](Data/cf-standard-names/docs/standard-name-contributors.html) to CF Standard Names<br>
@@ -249,6 +252,16 @@ N.B. For technical reasons, no standard name table was published with version nu
 - Current issues in the [CF `vocabularies` repo](https://github.com/cf-convention/vocabularies/issues), where proposals for additions and changes to standard names are made.
 - Current proposals for new standard names in the [CEDA vocabulary editor](https://cfeditor.ceda.ac.uk/proposals/1);
 click "Inactive" to see resolved proposals (from March 2011 onwards) i.e. those which have been either accepted and included in the standard name table or rejected.
+
+</div>
+<div class="col-md-6">
+
+<div class="embed-responsive embed-responsive-16by9">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6OZBIZa_0no?si=wLjfGRw8vvyVAhI6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+</div>
+</div>
 
 ## Area Type Table (v13, 20 March 2025)
 

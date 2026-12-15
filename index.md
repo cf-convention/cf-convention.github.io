@@ -8,7 +8,7 @@ hero_gradient: to bottom, rgb(70, 110, 140), rgb(30, 70, 110)
 hero_header: CF Metadata Conventions # Only displays if hero_image or hero_gradient are provided
 #hero_paragraph: Some words about the CF Conventions # Only displays if hero_image or hero_gradient are provided
 hero_button_text: View latest release # Only displays if hero_image or hero_gradient are provided
-hero_button_url: Data/cf-conventions/cf-conventions-1.13/cf-conventions.html # Only displays if hero_image or hero_gradient are provided
+hero_button_url: Data/cf-conventions/cf-conventions-1.14/cf-conventions.html # Only displays if hero_image or hero_gradient are provided
 ---
 
 <br>
@@ -35,10 +35,10 @@ markdown="1" signals that the text within the div is markdown, not HTML. -->
 [HTML](/cf-conventions/cf-conventions.html)
 [PDF](/cf-conventions/cf-conventions.pdf)
 
-### Latest release (1.13)
+### Latest release (1.14)
 
-[HTML](Data/cf-conventions/cf-conventions-1.13/cf-conventions.html) 
-[PDF](Data/cf-conventions/cf-conventions-1.13/cf-conventions.pdf) 
+[HTML](Data/cf-conventions/cf-conventions-1.14/cf-conventions.html) 
+[PDF](Data/cf-conventions/cf-conventions-1.14/cf-conventions.pdf) 
 
 ### Latest vocabularies
 

@@ -88,12 +88,12 @@ See the [documentation](https://nco.sourceforge.net/nco.html) for a full descrip
 
 ### netCDF Flattener - Flatten netCDF files
 
-The [netCDF Flattener](https://gitlab.eumetsat.int/open-source/netcdf-flattener/) Python package takes netCDF objects that use groups and flattens them while preserving references as described in the [Groups section](http://cfconventions.org/Data/cf-conventions/cf-conventions-1.13/cf-conventions.html#groups) of the CF Conventions.
+The [netCDF Flattener](https://gitlab.eumetsat.int/open-source/netcdf-flattener/) Python package takes netCDF objects that use groups and flattens them while preserving references as described in the [Groups section](http://cfconventions.org/Data/cf-conventions/cf-conventions-1.14/cf-conventions.html#groups) of the CF Conventions.
 The resulting object is logically equivalent to the original, and can be processed by software that isn't able to work with files that use netCDF-4 groups.
 
 ### netCDF-Java Library
 
-The [netCDF Java library](https://archive.unidata.ucar.edu/software/netcdf-java/) provides an interface for scientific data access.
+The [netCDF Java library](https://docs.unidata.ucar.edu/netcdf-java/current/userguide/index.html) provides an interface for scientific data access.
 It can be used to read scientific data from a variety of file formats including netCDF, HDF, GRIB, BUFR, and many others, as well as a variety of remote data access protocols.
 It implements the [Unidata Common Data Model](https://docs.unidata.ucar.edu/netcdf-java/current/userguide/common_data_model_overview.html) which uses CF and other metadata conventions in its Coordinate System and Scientific Feature Type layers.
 NetCDF-Java can write netCDF-3/4 files that conform to the CF Metadata Conventions.
@@ -110,6 +110,12 @@ The service returns subsets as CF compliant netCDF-3/4 files, in addition to oth
 
 [Xarray](http://xarray.pydata.org/) is a python package designed for working with labelled, multi-dimensional array data, built around the netCDF data model.
 It uses CF Conventions in several ways, such as encoding / decoding variables and interpreting metadata for visualization.
+
+#### Pandera xarray - schema validation for xarray datasets
+
+[Pandera xarray](https://pandera.readthedocs.io/en/latest/xarray_guide/index.html) extends Pandera with support for validating xarray `Dataset`, `DataArray`, and `DataTree` objects. It can validate dimensions, variable names, data types, and selected metadata conventions, including some checks related to CF metadata such as `standard_name` and `units`.
+
+This makes it a useful schema validation tool for xarray-based workflows that want to enforce some CF-related expectations, even though it is not a full CF compliance checker.
 
 ### `gridded` - A Python API for accessing / working with gridded model results on multiple grid types
 
@@ -131,6 +137,11 @@ The goal of xCDAT is to provide generalizable features and utilities for simple 
 ### `cf_xarray` - Python package for interpreting CF metadata on xarray objects
 
 [cf_xarray](https://cf-xarray.readthedocs.io/en/latest/index.html) mainly provides an accessor (`DataArray.cf` or `Dataset.cf`) that allows you to interpret [Climate and Forecast metadata convention attributes](http://cfconventions.org/) present on [xarray](https://github.com/pydata/xarray) objects.
+
+### `ncdfCF` - R package for reading and writing CF-encoded netCDF files
+
+R package [`ncdfCF`](https://cran.r-project.org/package=ncdfCF) reads and writes a wide variety of CF-encoded netCDF files, providing users with a high-level view of the dataset: all data variables are identified and associated with related data such as coordinate variables, boundary variables, auxiliary latitude-longitude grids, ancillary and external variables, formula terms, etc.
+The package contains a full set of functions to subset and select data, summarising over time, profiles by location or transect, as well as basic processing functions such as arithmetic and plotting.
 
 ## Commercial Software Packages
 

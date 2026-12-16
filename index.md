@@ -8,7 +8,7 @@ hero_gradient: to bottom, rgb(70, 110, 140), rgb(30, 70, 110)
 hero_header: CF Metadata Conventions # Only displays if hero_image or hero_gradient are provided
 #hero_paragraph: Some words about the CF Conventions # Only displays if hero_image or hero_gradient are provided
 hero_button_text: View latest release # Only displays if hero_image or hero_gradient are provided
-hero_button_url: Data/cf-conventions/cf-conventions-1.13/cf-conventions.html # Only displays if hero_image or hero_gradient are provided
+hero_button_url: Data/cf-conventions/cf-conventions-1.14/cf-conventions.html # Only displays if hero_image or hero_gradient are provided
 hero_button2_text: View standard names # Optional second button; only displays if hero_image or hero_gradient are provided
 hero_button2_url: Data/cf-standard-names/current/build/cf-standard-name-table.html # Optional second button; only displays if hero_image or hero_gradient are provided
 ---
@@ -56,9 +56,9 @@ Initially CF was developed for gridded datasets created with the netCDF API from
 
 ### Conventions
 
-<span class="button-label">Latest release (1.13)</span>
-[HTML](Data/cf-conventions/cf-conventions-1.13/cf-conventions.html){:.btn .btn-primary .btn-lg .btn-spaced}
-[PDF](Data/cf-conventions/cf-conventions-1.13/cf-conventions.pdf){:.btn .btn-primary .btn-lg .btn-spaced}
+<span class="button-label">Latest release (1.14)</span>
+[HTML](Data/cf-conventions/cf-conventions-1.14/cf-conventions.html){:.btn .btn-primary .btn-lg .btn-spaced}
+[PDF](Data/cf-conventions/cf-conventions-1.14/cf-conventions.pdf){:.btn .btn-primary .btn-lg .btn-spaced}
 
 <span class="button-label">Working draft</span>
 [HTML](/cf-conventions/cf-conventions.html){:.btn .btn-default .btn-lg .btn-spaced}

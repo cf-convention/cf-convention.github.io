@@ -1,10 +1,20 @@
-verbose = "error"
-no_progress = true
-timeout = 300 # maximum HTTP request timeout (defaut is 20 seconds)
-max_retries = 10 # increase from default (3 retries)
-retry_wait_time = 2 # Minimum wait time in seconds between retries of failed requests (default: 1)
+verbose = "info"
+no_progress = false
 
-accept = ["200", "429", "403"]
+cache = true
+max_cache_age = "1d"
+cache_exclude_status = ["400..=599"]
+
+timeout = 30
+max_retries = 2
+retry_wait_time = 1
+
+max_concurrency = 32
+host_concurrency = 4
+host_request_interval = "250ms"
+max_redirects = 10
+
+accept = ["200..=299", "403", "429"]
 
 exclude = [
     "cfeditor.ceda.ac.uk",                                # standard_name_rule, vocabularies, discussion

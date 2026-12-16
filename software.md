@@ -30,6 +30,13 @@ The Compliance Checker can be used as a command-line tool or as a library that c
 The Compliance Checker also includes a [web-based version](https://data.ioos.us/compliance/index.html) that enables a broader audience and improve accessibility for the checker.
 With the web version, providers can simply provide a link or upload their datasets and get the full suite of capabilities that Compliance Checker offers.
 
+### Reference reader for the time-dependent rotated grid mapping
+
+The [reference reader](https://github.com/hilawe/swathproj/tree/main/verification/cf_proposal) is a small Python tool that checks one part of the conventions, the `time_dependent_rotated_latitude_longitude` grid mapping accepted for CF 1.14.
+It applies the conformance requirements for that grid mapping to a netCDF file and rebuilds latitude and longitude from the mapping, for comparison with stored coordinates.
+It covers that grid mapping alone and is not a general compliance checker.
+It comes with two example files, one constructed and one cut from a real swath orbit, and with tests.
+
 ## Free and Open Source Software Packages
 
 ### CDO - Climate Data Operators
